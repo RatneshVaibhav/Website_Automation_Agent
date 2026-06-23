@@ -1,0 +1,28 @@
+{
+  "name": "website-automation-agent",
+  "version": "1.0.0",
+  "description": "A GenAI browser-automation agent: an LLM brain (Gemini) drives Playwright hands to perceive a web page and fill its form fields autonomously.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/run.ts",
+    "agent": "tsx src/run.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "@google/genai": "^1.5.0",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.45.0",
+    "sharp": "^0.33.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}
